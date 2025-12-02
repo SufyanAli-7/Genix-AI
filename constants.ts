@@ -1,4 +1,4 @@
-export const Max_FREE_COUNTS = 12;
+export const Max_FREE_COUNTS = 1200;
 
 
 export const TESTIMONIALS = [
