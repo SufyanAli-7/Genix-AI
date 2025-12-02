@@ -148,7 +148,7 @@ export const LandingContent = () => {
                 <ul className="space-y-3">
                   <li className="flex items-center text-gray-300">
                     <span className="text-green-500 mr-3">✦</span>
-                    12 AI Credits
+                    1200 AI Credits
                   </li>
                   <li className="flex items-center text-gray-300">
                     <span className="text-green-500 mr-3">✦</span>
